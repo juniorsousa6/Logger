@@ -216,3 +216,42 @@ class Pacote(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Multicam(unittest.TestCase):
+    """Connection Surreal (06/12/2026): multicam renderizado drop a drop em jobs "Single clip" com In/Out,
+    na mesma pasta; o ultimo lote saiu todo como "V1-0027_Drop N.mp4"."""
+
+    def setUp(self):
+        self.d = json.loads((Path(__file__).parent / "fixtures" / "connection_surreal_resolve.json").read_text(encoding="utf-8"))
+        self.mc = [f"V1-{i:04d}_Drop {i}.mp4" for i in range(1, 27)] + [f"V1-0027_Drop {i}.mp4" for i in range(27, 31)]
+        self.sc = [f"V1-{i:04d}_{c['name'][:-4]}.mp4" for i, c in enumerate(self.d["jobs"][4]["clips"], 1)]
+
+    def plan(self):
+        return p.build_plan(self.d, listdir=lambda d: self.mc if d.endswith("multicam") else self.sc)
+
+    def test_uma_secao_por_pasta(self):
+        jobs = self.plan()["jobs"]
+        self.assertEqual([j["target_dir"].rsplit("/", 1)[1] for j in jobs], ["9x16 multicam", "9x16 single cam"])
+
+    def test_todos_os_drops_do_multicam(self):
+        mc = self.plan()["jobs"][0]
+        self.assertEqual(mc["ok"], 30)
+        rows = {r["old"]: r["new"] for r in mc["rows"]}
+        self.assertEqual(rows["V1-0001_Drop 1.mp4"], "1_Connection Surreal Cardio.mp4")
+        self.assertEqual(rows["V1-0014_Drop 14.mp4"], "14_Connection Surreal Around.mp4")
+        self.assertEqual(rows["V1-0027_Drop 27.mp4"], "27_Connection Surreal.mp4")
+        self.assertEqual(rows["V1-0027_Drop 29.mp4"], "29_Connection Surreal The Ride.mp4")
+
+    def test_multicam_igual_ao_single_cam(self):
+        mc, sc = self.plan()["jobs"]
+        self.assertEqual([r["new"] for r in mc["rows"]], [r["new"] for r in sc["rows"]])
+
+    def test_single_clip_nao_usa_numero_do_render(self):
+        # sem o nome do clipe, o "0027" de um Single clip nao diz qual drop e
+        mc = p.build_plan(self.d, listdir=lambda d: ["V1-0027_Outro nome.mp4"])["jobs"][0]
+        self.assertEqual(mc["rows"][0]["status"], "clipe não achado na timeline")
+
+    def test_individual_clips_sozinho_continua_igual(self):
+        sc = self.d["jobs"][4]
+        self.assertIs(p.merge_jobs([sc])[0], sc)
