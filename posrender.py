@@ -184,7 +184,7 @@ def plan_job(job, files, titles_fix=None):
             continue
         track, num, clip = int(m.group(1)), int(m.group(2)), m.group(3)
         hits = by_name.get((track, clip))
-        if not hits and clip not in all_names and num in by_n and by_n[num][0] == track:
+        if not hits and not job.get("by_name_only") and clip not in all_names and num in by_n and by_n[num][0] == track:
             hits = [by_n[num][1]]   # nome do render (Custom name) no lugar do nome do clipe
         if not hits:
             row["status"] = "clipe não achado na timeline"
@@ -220,15 +220,49 @@ def _natkey(s):
     return [int(x) if x.isdigit() else x.lower() for x in re.split(r"(\d+)", s)]
 
 
+def _single_clip(job):
+    mode = (job.get("mode") or "").lower()
+    return bool(mode) and "individual" not in mode
+
+
+def merge_jobs(jobs):
+    """Renders da mesma timeline para a mesma pasta viram uma secao so.
+
+    Multicam do Connection Surreal (06/12/2026): o Junior renderiza cada drop como um job "Single clip"
+    com In/Out no clipe ("V1-0027_Drop 28.mp4", "V1-0027_Drop 29.mp4"…). Cada job sozinho so enxerga o
+    proprio clipe (vira o n. 1 e o resto da pasta fica "clipe nao achado"). Juntos, e sem In/Out, o
+    numero de cada drop e a posicao do clipe na timeline inteira, achado pelo nome ("Drop 28")."""
+    groups, order = {}, []
+    for job in jobs:
+        key = (job.get("target_dir", ""), job.get("timeline", ""))
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(job)
+    out = []
+    for key in order:
+        g = groups[key]
+        if len(g) == 1 and not _single_clip(g[0]):
+            out.append(g[0])
+            continue
+        m = dict(g[0])
+        m.update(mark_in=None, mark_out=None, by_name_only=True, renders=len(g))
+        out.append(m)
+    return out
+
+
 def build_plan(resolve_data, titles_fix=None, listdir=os.listdir):
     """resolve_data = saida de read_resolve(). So entram renders terminados."""
     out = {"project": resolve_data.get("project", ""), "jobs": [], "pending": []}
+    done = []
     for job in resolve_data.get("jobs", []):
         st = (job.get("status") or "").lower()
         if st and st not in ("complete", "completo", "concluído"):
             out["pending"].append({"timeline": job.get("timeline", ""), "status": job.get("status"),
                                    "pct": job.get("pct", 0), "eta_ms": job.get("eta_ms")})
             continue
+        done.append(job)
+    for job in merge_jobs(done):
         try:
             files = listdir(job["target_dir"])
         except OSError:
@@ -353,9 +387,6 @@ def read_resolve():
             for f, m in (t.GetMarkers() or {}).items():
                 job["markers"].append({"frame": int(base + f), "name": m.get("name", ""), "color": m.get("color", ""),
                                        "duration": int(m.get("duration") or 0)})
-        if "individual" not in (job["mode"] or "").lower():
-            job["status"] = job["status"] or "?"
-            job["note"] = "render em arquivo único: não dá para separar os drops"
         out["jobs"].append(job)
     return out
 

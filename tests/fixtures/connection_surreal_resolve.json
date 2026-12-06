@@ -1,0 +1,2906 @@
+{
+ "project": "Connection Surreal",
+ "jobs": [
+  {
+   "timeline": "9x16 · Drops",
+   "target_dir": "/Users/juniorsousa/Library/CloudStorage/Dropbox/VIOT/2026_12_06 - Connection Surreal/9x16 multicam",
+   "mark_in": 200763,
+   "mark_out": 201451,
+   "mode": "Single clip",
+   "output": "V1-0027_Drop 27.mp4",
+   "status": "Complete",
+   "pct": 100,
+   "eta_ms": null,
+   "clips": [
+    {
+     "track": 1,
+     "name": "Drop 1",
+     "start": 94868,
+     "end": 95577
+    },
+    {
+     "track": 1,
+     "name": "Drop 2",
+     "start": 97017,
+     "end": 97821
+    },
+    {
+     "track": 1,
+     "name": "Drop 3",
+     "start": 99517,
+     "end": 100232
+    },
+    {
+     "track": 1,
+     "name": "Drop 4",
+     "start": 102362,
+     "end": 103076
+    },
+    {
+     "track": 1,
+     "name": "Drop 5",
+     "start": 108428,
+     "end": 109138
+    },
+    {
+     "track": 1,
+     "name": "Drop 6",
+     "start": 111992,
+     "end": 112720
+    },
+    {
+     "track": 1,
+     "name": "Drop 7",
+     "start": 115211,
+     "end": 115925
+    },
+    {
+     "track": 1,
+     "name": "Drop 8",
+     "start": 117520,
+     "end": 118234
+    },
+    {
+     "track": 1,
+     "name": "Drop 9",
+     "start": 119673,
+     "end": 120387
+    },
+    {
+     "track": 1,
+     "name": "Drop 10",
+     "start": 121814,
+     "end": 122528
+    },
+    {
+     "track": 1,
+     "name": "Drop 11",
+     "start": 125027,
+     "end": 125741
+    },
+    {
+     "track": 1,
+     "name": "Drop 12",
+     "start": 127526,
+     "end": 128240
+    },
+    {
+     "track": 1,
+     "name": "Drop 13",
+     "start": 130025,
+     "end": 130739
+    },
+    {
+     "track": 1,
+     "name": "Drop 14",
+     "start": 140028,
+     "end": 140742
+    },
+    {
+     "track": 1,
+     "name": "Drop 15",
+     "start": 144835,
+     "end": 145549
+    },
+    {
+     "track": 1,
+     "name": "Drop 16",
+     "start": 148404,
+     "end": 149119
+    },
+    {
+     "track": 1,
+     "name": "Drop 17",
+     "start": 151614,
+     "end": 152331
+    },
+    {
+     "track": 1,
+     "name": "Drop 18",
+     "start": 154829,
+     "end": 155543
+    },
+    {
+     "track": 1,
+     "name": "Drop 19",
+     "start": 157116,
+     "end": 158198
+    },
+    {
+     "track": 1,
+     "name": "Drop 20",
+     "start": 162192,
+     "end": 162906
+    },
+    {
+     "track": 1,
+     "name": "Drop 21",
+     "start": 165405,
+     "end": 166119
+    },
+    {
+     "track": 1,
+     "name": "Drop 22",
+     "start": 168617,
+     "end": 169331
+    },
+    {
+     "track": 1,
+     "name": "Drop 23",
+     "start": 172186,
+     "end": 172900
+    },
+    {
+     "track": 1,
+     "name": "Drop 24",
+     "start": 183609,
+     "end": 184323
+    },
+    {
+     "track": 1,
+     "name": "Drop 25",
+     "start": 186822,
+     "end": 187536
+    },
+    {
+     "track": 1,
+     "name": "Drop 26",
+     "start": 196817,
+     "end": 197531
+    },
+    {
+     "track": 1,
+     "name": "Drop 27",
+     "start": 200763,
+     "end": 201452
+    },
+    {
+     "track": 1,
+     "name": "Drop 28",
+     "start": 208591,
+     "end": 209299
+    },
+    {
+     "track": 1,
+     "name": "Drop 29",
+     "start": 210738,
+     "end": 211452
+    },
+    {
+     "track": 1,
+     "name": "Drop 30",
+     "start": 213951,
+     "end": 214665
+    }
+   ],
+   "markers": [
+    {
+     "frame": 92524,
+     "name": "DROP 1",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95226,
+     "name": "DROP 2",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95314,
+     "name": "♪ Viot - Cardio (Extended Mix)",
+     "color": "Purple",
+     "duration": 5466
+    },
+    {
+     "frame": 97374,
+     "name": "DROP 3",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 99874,
+     "name": "DROP 4",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 102719,
+     "name": "DROP 5",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 105570,
+     "name": "DROP 6",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 107355,
+     "name": "DROP 7",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 108784,
+     "name": "DROP 8",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 112360,
+     "name": "DROP 9",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 115567,
+     "name": "DROP 10",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 117877,
+     "name": "DROP 11",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120029,
+     "name": "DROP 12",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120396,
+     "name": "♪ Viot - Flex (Extended Mix)",
+     "color": "Purple",
+     "duration": 5310
+    },
+    {
+     "frame": 120988,
+     "name": "♪ Kevin McKay, Discosteps - Only You (Extended Mix)",
+     "color": "Sand",
+     "duration": 2388
+    },
+    {
+     "frame": 122171,
+     "name": "DROP 13",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 123599,
+     "name": "DROP 14",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 125384,
+     "name": "DROP 15",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 126823,
+     "name": "DROP 16",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 127873,
+     "name": "♪ Adrian Hour - Kickback (Original Mix)",
+     "color": "Purple",
+     "duration": 3622
+    },
+    {
+     "frame": 127883,
+     "name": "DROP 17",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 130382,
+     "name": "DROP 18",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 131752,
+     "name": "♪ Sidney Charles - Swing Theory [www.slider.kz] (1)",
+     "color": "Sand",
+     "duration": 2668
+    },
+    {
+     "frame": 132144,
+     "name": "♪ Vintage Culture, Viot - Anthem (Original Mix)",
+     "color": "Purple",
+     "duration": 6715
+    },
+    {
+     "frame": 132166,
+     "name": "DROP 19",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 133593,
+     "name": "DROP 20",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 137518,
+     "name": "DROP 21",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 139258,
+     "name": "♪ Noir feat. Haze - Around (Viot, Gabe & Bhaskar Remix)",
+     "color": "Purple",
+     "duration": 8033
+    },
+    {
+     "frame": 140385,
+     "name": "DROP 22",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 142526,
+     "name": "DROP 23",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 145192,
+     "name": "DROP 24",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 147334,
+     "name": "DROP 25",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 148759,
+     "name": "DROP 26",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 151973,
+     "name": "DROP 27",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 154662,
+     "name": "♪ Jorge Ben - Chove Chuva (Viot & Let BR Remix)",
+     "color": "Purple",
+     "duration": 5792
+    },
+    {
+     "frame": 155186,
+     "name": "DROP 28",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 157819,
+     "name": "DROP 29",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 159960,
+     "name": "DROP 30",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 162180,
+     "name": "♪ Carloh - Back To House (Original Mix)",
+     "color": "Purple",
+     "duration": 5078
+    },
+    {
+     "frame": 162549,
+     "name": "DROP 31",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 165762,
+     "name": "DROP 32",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 168722,
+     "name": "♪ Adam Ten, Viot - Put Id Down 30.8",
+     "color": "Purple",
+     "duration": 5918
+    },
+    {
+     "frame": 168974,
+     "name": "DROP 33",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 172543,
+     "name": "DROP 34",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 173971,
+     "name": "DROP 35",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175031,
+     "name": "DROP 36",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175342,
+     "name": "♪ Khia - My Neck My Back (Beltran Funky Edit)",
+     "color": "Purple",
+     "duration": 6803
+    },
+    {
+     "frame": 176470,
+     "name": "DROP 37",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 177541,
+     "name": "DROP 38",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 180040,
+     "name": "DROP 39",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 182124,
+     "name": "♪ Cajmere, Dajae - Brighter Days (Marco Lys Remix)",
+     "color": "Purple",
+     "duration": 6438
+    },
+    {
+     "frame": 182174,
+     "name": "DROP 40",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 183966,
+     "name": "DROP 41",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 187179,
+     "name": "DROP 42",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 188964,
+     "name": "DROP 43",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 190813,
+     "name": "♪ Música do Timeline 4 Set 7 (98:02)",
+     "color": "Sand",
+     "duration": 555
+    },
+    {
+     "frame": 191106,
+     "name": "DROP 44",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 194318,
+     "name": "♪ Música do Timeline 4 Set 7 (100:31)",
+     "color": "Sand",
+     "duration": 746
+    },
+    {
+     "frame": 194675,
+     "name": "DROP 45",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 197174,
+     "name": "DROP 46",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 198602,
+     "name": "DROP 47",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 201097,
+     "name": "DROP 48",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 202880,
+     "name": "DROP 49",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 204665,
+     "name": "DROP 50",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 206449,
+     "name": "DROP 51",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 208935,
+     "name": "♪ Viot - The Ride (Original Mix)",
+     "color": "Purple",
+     "duration": 6356
+    },
+    {
+     "frame": 208948,
+     "name": "DROP 52",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 211095,
+     "name": "DROP 53",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 214308,
+     "name": "DROP 54",
+     "color": "Red",
+     "duration": 1
+    }
+   ]
+  },
+  {
+   "timeline": "9x16 · Drops",
+   "target_dir": "/Users/juniorsousa/Library/CloudStorage/Dropbox/VIOT/2026_12_06 - Connection Surreal/9x16 multicam",
+   "mark_in": 208591,
+   "mark_out": 209298,
+   "mode": "Single clip",
+   "output": "V1-0027_Drop 28.mp4",
+   "status": "Complete",
+   "pct": 100,
+   "eta_ms": null,
+   "clips": [
+    {
+     "track": 1,
+     "name": "Drop 1",
+     "start": 94868,
+     "end": 95577
+    },
+    {
+     "track": 1,
+     "name": "Drop 2",
+     "start": 97017,
+     "end": 97821
+    },
+    {
+     "track": 1,
+     "name": "Drop 3",
+     "start": 99517,
+     "end": 100232
+    },
+    {
+     "track": 1,
+     "name": "Drop 4",
+     "start": 102362,
+     "end": 103076
+    },
+    {
+     "track": 1,
+     "name": "Drop 5",
+     "start": 108428,
+     "end": 109138
+    },
+    {
+     "track": 1,
+     "name": "Drop 6",
+     "start": 111992,
+     "end": 112720
+    },
+    {
+     "track": 1,
+     "name": "Drop 7",
+     "start": 115211,
+     "end": 115925
+    },
+    {
+     "track": 1,
+     "name": "Drop 8",
+     "start": 117520,
+     "end": 118234
+    },
+    {
+     "track": 1,
+     "name": "Drop 9",
+     "start": 119673,
+     "end": 120387
+    },
+    {
+     "track": 1,
+     "name": "Drop 10",
+     "start": 121814,
+     "end": 122528
+    },
+    {
+     "track": 1,
+     "name": "Drop 11",
+     "start": 125027,
+     "end": 125741
+    },
+    {
+     "track": 1,
+     "name": "Drop 12",
+     "start": 127526,
+     "end": 128240
+    },
+    {
+     "track": 1,
+     "name": "Drop 13",
+     "start": 130025,
+     "end": 130739
+    },
+    {
+     "track": 1,
+     "name": "Drop 14",
+     "start": 140028,
+     "end": 140742
+    },
+    {
+     "track": 1,
+     "name": "Drop 15",
+     "start": 144835,
+     "end": 145549
+    },
+    {
+     "track": 1,
+     "name": "Drop 16",
+     "start": 148404,
+     "end": 149119
+    },
+    {
+     "track": 1,
+     "name": "Drop 17",
+     "start": 151614,
+     "end": 152331
+    },
+    {
+     "track": 1,
+     "name": "Drop 18",
+     "start": 154829,
+     "end": 155543
+    },
+    {
+     "track": 1,
+     "name": "Drop 19",
+     "start": 157116,
+     "end": 158198
+    },
+    {
+     "track": 1,
+     "name": "Drop 20",
+     "start": 162192,
+     "end": 162906
+    },
+    {
+     "track": 1,
+     "name": "Drop 21",
+     "start": 165405,
+     "end": 166119
+    },
+    {
+     "track": 1,
+     "name": "Drop 22",
+     "start": 168617,
+     "end": 169331
+    },
+    {
+     "track": 1,
+     "name": "Drop 23",
+     "start": 172186,
+     "end": 172900
+    },
+    {
+     "track": 1,
+     "name": "Drop 24",
+     "start": 183609,
+     "end": 184323
+    },
+    {
+     "track": 1,
+     "name": "Drop 25",
+     "start": 186822,
+     "end": 187536
+    },
+    {
+     "track": 1,
+     "name": "Drop 26",
+     "start": 196817,
+     "end": 197531
+    },
+    {
+     "track": 1,
+     "name": "Drop 27",
+     "start": 200763,
+     "end": 201452
+    },
+    {
+     "track": 1,
+     "name": "Drop 28",
+     "start": 208591,
+     "end": 209299
+    },
+    {
+     "track": 1,
+     "name": "Drop 29",
+     "start": 210738,
+     "end": 211452
+    },
+    {
+     "track": 1,
+     "name": "Drop 30",
+     "start": 213951,
+     "end": 214665
+    }
+   ],
+   "markers": [
+    {
+     "frame": 92524,
+     "name": "DROP 1",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95226,
+     "name": "DROP 2",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95314,
+     "name": "♪ Viot - Cardio (Extended Mix)",
+     "color": "Purple",
+     "duration": 5466
+    },
+    {
+     "frame": 97374,
+     "name": "DROP 3",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 99874,
+     "name": "DROP 4",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 102719,
+     "name": "DROP 5",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 105570,
+     "name": "DROP 6",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 107355,
+     "name": "DROP 7",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 108784,
+     "name": "DROP 8",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 112360,
+     "name": "DROP 9",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 115567,
+     "name": "DROP 10",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 117877,
+     "name": "DROP 11",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120029,
+     "name": "DROP 12",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120396,
+     "name": "♪ Viot - Flex (Extended Mix)",
+     "color": "Purple",
+     "duration": 5310
+    },
+    {
+     "frame": 120988,
+     "name": "♪ Kevin McKay, Discosteps - Only You (Extended Mix)",
+     "color": "Sand",
+     "duration": 2388
+    },
+    {
+     "frame": 122171,
+     "name": "DROP 13",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 123599,
+     "name": "DROP 14",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 125384,
+     "name": "DROP 15",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 126823,
+     "name": "DROP 16",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 127873,
+     "name": "♪ Adrian Hour - Kickback (Original Mix)",
+     "color": "Purple",
+     "duration": 3622
+    },
+    {
+     "frame": 127883,
+     "name": "DROP 17",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 130382,
+     "name": "DROP 18",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 131752,
+     "name": "♪ Sidney Charles - Swing Theory [www.slider.kz] (1)",
+     "color": "Sand",
+     "duration": 2668
+    },
+    {
+     "frame": 132144,
+     "name": "♪ Vintage Culture, Viot - Anthem (Original Mix)",
+     "color": "Purple",
+     "duration": 6715
+    },
+    {
+     "frame": 132166,
+     "name": "DROP 19",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 133593,
+     "name": "DROP 20",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 137518,
+     "name": "DROP 21",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 139258,
+     "name": "♪ Noir feat. Haze - Around (Viot, Gabe & Bhaskar Remix)",
+     "color": "Purple",
+     "duration": 8033
+    },
+    {
+     "frame": 140385,
+     "name": "DROP 22",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 142526,
+     "name": "DROP 23",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 145192,
+     "name": "DROP 24",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 147334,
+     "name": "DROP 25",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 148759,
+     "name": "DROP 26",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 151973,
+     "name": "DROP 27",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 154662,
+     "name": "♪ Jorge Ben - Chove Chuva (Viot & Let BR Remix)",
+     "color": "Purple",
+     "duration": 5792
+    },
+    {
+     "frame": 155186,
+     "name": "DROP 28",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 157819,
+     "name": "DROP 29",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 159960,
+     "name": "DROP 30",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 162180,
+     "name": "♪ Carloh - Back To House (Original Mix)",
+     "color": "Purple",
+     "duration": 5078
+    },
+    {
+     "frame": 162549,
+     "name": "DROP 31",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 165762,
+     "name": "DROP 32",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 168722,
+     "name": "♪ Adam Ten, Viot - Put Id Down 30.8",
+     "color": "Purple",
+     "duration": 5918
+    },
+    {
+     "frame": 168974,
+     "name": "DROP 33",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 172543,
+     "name": "DROP 34",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 173971,
+     "name": "DROP 35",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175031,
+     "name": "DROP 36",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175342,
+     "name": "♪ Khia - My Neck My Back (Beltran Funky Edit)",
+     "color": "Purple",
+     "duration": 6803
+    },
+    {
+     "frame": 176470,
+     "name": "DROP 37",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 177541,
+     "name": "DROP 38",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 180040,
+     "name": "DROP 39",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 182124,
+     "name": "♪ Cajmere, Dajae - Brighter Days (Marco Lys Remix)",
+     "color": "Purple",
+     "duration": 6438
+    },
+    {
+     "frame": 182174,
+     "name": "DROP 40",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 183966,
+     "name": "DROP 41",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 187179,
+     "name": "DROP 42",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 188964,
+     "name": "DROP 43",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 190813,
+     "name": "♪ Música do Timeline 4 Set 7 (98:02)",
+     "color": "Sand",
+     "duration": 555
+    },
+    {
+     "frame": 191106,
+     "name": "DROP 44",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 194318,
+     "name": "♪ Música do Timeline 4 Set 7 (100:31)",
+     "color": "Sand",
+     "duration": 746
+    },
+    {
+     "frame": 194675,
+     "name": "DROP 45",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 197174,
+     "name": "DROP 46",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 198602,
+     "name": "DROP 47",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 201097,
+     "name": "DROP 48",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 202880,
+     "name": "DROP 49",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 204665,
+     "name": "DROP 50",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 206449,
+     "name": "DROP 51",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 208935,
+     "name": "♪ Viot - The Ride (Original Mix)",
+     "color": "Purple",
+     "duration": 6356
+    },
+    {
+     "frame": 208948,
+     "name": "DROP 52",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 211095,
+     "name": "DROP 53",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 214308,
+     "name": "DROP 54",
+     "color": "Red",
+     "duration": 1
+    }
+   ]
+  },
+  {
+   "timeline": "9x16 · Drops",
+   "target_dir": "/Users/juniorsousa/Library/CloudStorage/Dropbox/VIOT/2026_12_06 - Connection Surreal/9x16 multicam",
+   "mark_in": 210738,
+   "mark_out": 211451,
+   "mode": "Single clip",
+   "output": "V1-0027_Drop 29.mp4",
+   "status": "Complete",
+   "pct": 100,
+   "eta_ms": null,
+   "clips": [
+    {
+     "track": 1,
+     "name": "Drop 1",
+     "start": 94868,
+     "end": 95577
+    },
+    {
+     "track": 1,
+     "name": "Drop 2",
+     "start": 97017,
+     "end": 97821
+    },
+    {
+     "track": 1,
+     "name": "Drop 3",
+     "start": 99517,
+     "end": 100232
+    },
+    {
+     "track": 1,
+     "name": "Drop 4",
+     "start": 102362,
+     "end": 103076
+    },
+    {
+     "track": 1,
+     "name": "Drop 5",
+     "start": 108428,
+     "end": 109138
+    },
+    {
+     "track": 1,
+     "name": "Drop 6",
+     "start": 111992,
+     "end": 112720
+    },
+    {
+     "track": 1,
+     "name": "Drop 7",
+     "start": 115211,
+     "end": 115925
+    },
+    {
+     "track": 1,
+     "name": "Drop 8",
+     "start": 117520,
+     "end": 118234
+    },
+    {
+     "track": 1,
+     "name": "Drop 9",
+     "start": 119673,
+     "end": 120387
+    },
+    {
+     "track": 1,
+     "name": "Drop 10",
+     "start": 121814,
+     "end": 122528
+    },
+    {
+     "track": 1,
+     "name": "Drop 11",
+     "start": 125027,
+     "end": 125741
+    },
+    {
+     "track": 1,
+     "name": "Drop 12",
+     "start": 127526,
+     "end": 128240
+    },
+    {
+     "track": 1,
+     "name": "Drop 13",
+     "start": 130025,
+     "end": 130739
+    },
+    {
+     "track": 1,
+     "name": "Drop 14",
+     "start": 140028,
+     "end": 140742
+    },
+    {
+     "track": 1,
+     "name": "Drop 15",
+     "start": 144835,
+     "end": 145549
+    },
+    {
+     "track": 1,
+     "name": "Drop 16",
+     "start": 148404,
+     "end": 149119
+    },
+    {
+     "track": 1,
+     "name": "Drop 17",
+     "start": 151614,
+     "end": 152331
+    },
+    {
+     "track": 1,
+     "name": "Drop 18",
+     "start": 154829,
+     "end": 155543
+    },
+    {
+     "track": 1,
+     "name": "Drop 19",
+     "start": 157116,
+     "end": 158198
+    },
+    {
+     "track": 1,
+     "name": "Drop 20",
+     "start": 162192,
+     "end": 162906
+    },
+    {
+     "track": 1,
+     "name": "Drop 21",
+     "start": 165405,
+     "end": 166119
+    },
+    {
+     "track": 1,
+     "name": "Drop 22",
+     "start": 168617,
+     "end": 169331
+    },
+    {
+     "track": 1,
+     "name": "Drop 23",
+     "start": 172186,
+     "end": 172900
+    },
+    {
+     "track": 1,
+     "name": "Drop 24",
+     "start": 183609,
+     "end": 184323
+    },
+    {
+     "track": 1,
+     "name": "Drop 25",
+     "start": 186822,
+     "end": 187536
+    },
+    {
+     "track": 1,
+     "name": "Drop 26",
+     "start": 196817,
+     "end": 197531
+    },
+    {
+     "track": 1,
+     "name": "Drop 27",
+     "start": 200763,
+     "end": 201452
+    },
+    {
+     "track": 1,
+     "name": "Drop 28",
+     "start": 208591,
+     "end": 209299
+    },
+    {
+     "track": 1,
+     "name": "Drop 29",
+     "start": 210738,
+     "end": 211452
+    },
+    {
+     "track": 1,
+     "name": "Drop 30",
+     "start": 213951,
+     "end": 214665
+    }
+   ],
+   "markers": [
+    {
+     "frame": 92524,
+     "name": "DROP 1",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95226,
+     "name": "DROP 2",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95314,
+     "name": "♪ Viot - Cardio (Extended Mix)",
+     "color": "Purple",
+     "duration": 5466
+    },
+    {
+     "frame": 97374,
+     "name": "DROP 3",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 99874,
+     "name": "DROP 4",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 102719,
+     "name": "DROP 5",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 105570,
+     "name": "DROP 6",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 107355,
+     "name": "DROP 7",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 108784,
+     "name": "DROP 8",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 112360,
+     "name": "DROP 9",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 115567,
+     "name": "DROP 10",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 117877,
+     "name": "DROP 11",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120029,
+     "name": "DROP 12",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120396,
+     "name": "♪ Viot - Flex (Extended Mix)",
+     "color": "Purple",
+     "duration": 5310
+    },
+    {
+     "frame": 120988,
+     "name": "♪ Kevin McKay, Discosteps - Only You (Extended Mix)",
+     "color": "Sand",
+     "duration": 2388
+    },
+    {
+     "frame": 122171,
+     "name": "DROP 13",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 123599,
+     "name": "DROP 14",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 125384,
+     "name": "DROP 15",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 126823,
+     "name": "DROP 16",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 127873,
+     "name": "♪ Adrian Hour - Kickback (Original Mix)",
+     "color": "Purple",
+     "duration": 3622
+    },
+    {
+     "frame": 127883,
+     "name": "DROP 17",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 130382,
+     "name": "DROP 18",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 131752,
+     "name": "♪ Sidney Charles - Swing Theory [www.slider.kz] (1)",
+     "color": "Sand",
+     "duration": 2668
+    },
+    {
+     "frame": 132144,
+     "name": "♪ Vintage Culture, Viot - Anthem (Original Mix)",
+     "color": "Purple",
+     "duration": 6715
+    },
+    {
+     "frame": 132166,
+     "name": "DROP 19",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 133593,
+     "name": "DROP 20",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 137518,
+     "name": "DROP 21",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 139258,
+     "name": "♪ Noir feat. Haze - Around (Viot, Gabe & Bhaskar Remix)",
+     "color": "Purple",
+     "duration": 8033
+    },
+    {
+     "frame": 140385,
+     "name": "DROP 22",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 142526,
+     "name": "DROP 23",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 145192,
+     "name": "DROP 24",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 147334,
+     "name": "DROP 25",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 148759,
+     "name": "DROP 26",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 151973,
+     "name": "DROP 27",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 154662,
+     "name": "♪ Jorge Ben - Chove Chuva (Viot & Let BR Remix)",
+     "color": "Purple",
+     "duration": 5792
+    },
+    {
+     "frame": 155186,
+     "name": "DROP 28",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 157819,
+     "name": "DROP 29",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 159960,
+     "name": "DROP 30",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 162180,
+     "name": "♪ Carloh - Back To House (Original Mix)",
+     "color": "Purple",
+     "duration": 5078
+    },
+    {
+     "frame": 162549,
+     "name": "DROP 31",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 165762,
+     "name": "DROP 32",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 168722,
+     "name": "♪ Adam Ten, Viot - Put Id Down 30.8",
+     "color": "Purple",
+     "duration": 5918
+    },
+    {
+     "frame": 168974,
+     "name": "DROP 33",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 172543,
+     "name": "DROP 34",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 173971,
+     "name": "DROP 35",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175031,
+     "name": "DROP 36",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175342,
+     "name": "♪ Khia - My Neck My Back (Beltran Funky Edit)",
+     "color": "Purple",
+     "duration": 6803
+    },
+    {
+     "frame": 176470,
+     "name": "DROP 37",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 177541,
+     "name": "DROP 38",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 180040,
+     "name": "DROP 39",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 182124,
+     "name": "♪ Cajmere, Dajae - Brighter Days (Marco Lys Remix)",
+     "color": "Purple",
+     "duration": 6438
+    },
+    {
+     "frame": 182174,
+     "name": "DROP 40",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 183966,
+     "name": "DROP 41",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 187179,
+     "name": "DROP 42",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 188964,
+     "name": "DROP 43",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 190813,
+     "name": "♪ Música do Timeline 4 Set 7 (98:02)",
+     "color": "Sand",
+     "duration": 555
+    },
+    {
+     "frame": 191106,
+     "name": "DROP 44",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 194318,
+     "name": "♪ Música do Timeline 4 Set 7 (100:31)",
+     "color": "Sand",
+     "duration": 746
+    },
+    {
+     "frame": 194675,
+     "name": "DROP 45",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 197174,
+     "name": "DROP 46",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 198602,
+     "name": "DROP 47",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 201097,
+     "name": "DROP 48",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 202880,
+     "name": "DROP 49",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 204665,
+     "name": "DROP 50",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 206449,
+     "name": "DROP 51",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 208935,
+     "name": "♪ Viot - The Ride (Original Mix)",
+     "color": "Purple",
+     "duration": 6356
+    },
+    {
+     "frame": 208948,
+     "name": "DROP 52",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 211095,
+     "name": "DROP 53",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 214308,
+     "name": "DROP 54",
+     "color": "Red",
+     "duration": 1
+    }
+   ]
+  },
+  {
+   "timeline": "9x16 · Drops",
+   "target_dir": "/Users/juniorsousa/Library/CloudStorage/Dropbox/VIOT/2026_12_06 - Connection Surreal/9x16 multicam",
+   "mark_in": 213951,
+   "mark_out": 214664,
+   "mode": "Single clip",
+   "output": "V1-0027_Drop 30.mp4",
+   "status": "Complete",
+   "pct": 100,
+   "eta_ms": null,
+   "clips": [
+    {
+     "track": 1,
+     "name": "Drop 1",
+     "start": 94868,
+     "end": 95577
+    },
+    {
+     "track": 1,
+     "name": "Drop 2",
+     "start": 97017,
+     "end": 97821
+    },
+    {
+     "track": 1,
+     "name": "Drop 3",
+     "start": 99517,
+     "end": 100232
+    },
+    {
+     "track": 1,
+     "name": "Drop 4",
+     "start": 102362,
+     "end": 103076
+    },
+    {
+     "track": 1,
+     "name": "Drop 5",
+     "start": 108428,
+     "end": 109138
+    },
+    {
+     "track": 1,
+     "name": "Drop 6",
+     "start": 111992,
+     "end": 112720
+    },
+    {
+     "track": 1,
+     "name": "Drop 7",
+     "start": 115211,
+     "end": 115925
+    },
+    {
+     "track": 1,
+     "name": "Drop 8",
+     "start": 117520,
+     "end": 118234
+    },
+    {
+     "track": 1,
+     "name": "Drop 9",
+     "start": 119673,
+     "end": 120387
+    },
+    {
+     "track": 1,
+     "name": "Drop 10",
+     "start": 121814,
+     "end": 122528
+    },
+    {
+     "track": 1,
+     "name": "Drop 11",
+     "start": 125027,
+     "end": 125741
+    },
+    {
+     "track": 1,
+     "name": "Drop 12",
+     "start": 127526,
+     "end": 128240
+    },
+    {
+     "track": 1,
+     "name": "Drop 13",
+     "start": 130025,
+     "end": 130739
+    },
+    {
+     "track": 1,
+     "name": "Drop 14",
+     "start": 140028,
+     "end": 140742
+    },
+    {
+     "track": 1,
+     "name": "Drop 15",
+     "start": 144835,
+     "end": 145549
+    },
+    {
+     "track": 1,
+     "name": "Drop 16",
+     "start": 148404,
+     "end": 149119
+    },
+    {
+     "track": 1,
+     "name": "Drop 17",
+     "start": 151614,
+     "end": 152331
+    },
+    {
+     "track": 1,
+     "name": "Drop 18",
+     "start": 154829,
+     "end": 155543
+    },
+    {
+     "track": 1,
+     "name": "Drop 19",
+     "start": 157116,
+     "end": 158198
+    },
+    {
+     "track": 1,
+     "name": "Drop 20",
+     "start": 162192,
+     "end": 162906
+    },
+    {
+     "track": 1,
+     "name": "Drop 21",
+     "start": 165405,
+     "end": 166119
+    },
+    {
+     "track": 1,
+     "name": "Drop 22",
+     "start": 168617,
+     "end": 169331
+    },
+    {
+     "track": 1,
+     "name": "Drop 23",
+     "start": 172186,
+     "end": 172900
+    },
+    {
+     "track": 1,
+     "name": "Drop 24",
+     "start": 183609,
+     "end": 184323
+    },
+    {
+     "track": 1,
+     "name": "Drop 25",
+     "start": 186822,
+     "end": 187536
+    },
+    {
+     "track": 1,
+     "name": "Drop 26",
+     "start": 196817,
+     "end": 197531
+    },
+    {
+     "track": 1,
+     "name": "Drop 27",
+     "start": 200763,
+     "end": 201452
+    },
+    {
+     "track": 1,
+     "name": "Drop 28",
+     "start": 208591,
+     "end": 209299
+    },
+    {
+     "track": 1,
+     "name": "Drop 29",
+     "start": 210738,
+     "end": 211452
+    },
+    {
+     "track": 1,
+     "name": "Drop 30",
+     "start": 213951,
+     "end": 214665
+    }
+   ],
+   "markers": [
+    {
+     "frame": 92524,
+     "name": "DROP 1",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95226,
+     "name": "DROP 2",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95314,
+     "name": "♪ Viot - Cardio (Extended Mix)",
+     "color": "Purple",
+     "duration": 5466
+    },
+    {
+     "frame": 97374,
+     "name": "DROP 3",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 99874,
+     "name": "DROP 4",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 102719,
+     "name": "DROP 5",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 105570,
+     "name": "DROP 6",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 107355,
+     "name": "DROP 7",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 108784,
+     "name": "DROP 8",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 112360,
+     "name": "DROP 9",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 115567,
+     "name": "DROP 10",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 117877,
+     "name": "DROP 11",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120029,
+     "name": "DROP 12",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120396,
+     "name": "♪ Viot - Flex (Extended Mix)",
+     "color": "Purple",
+     "duration": 5310
+    },
+    {
+     "frame": 120988,
+     "name": "♪ Kevin McKay, Discosteps - Only You (Extended Mix)",
+     "color": "Sand",
+     "duration": 2388
+    },
+    {
+     "frame": 122171,
+     "name": "DROP 13",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 123599,
+     "name": "DROP 14",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 125384,
+     "name": "DROP 15",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 126823,
+     "name": "DROP 16",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 127873,
+     "name": "♪ Adrian Hour - Kickback (Original Mix)",
+     "color": "Purple",
+     "duration": 3622
+    },
+    {
+     "frame": 127883,
+     "name": "DROP 17",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 130382,
+     "name": "DROP 18",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 131752,
+     "name": "♪ Sidney Charles - Swing Theory [www.slider.kz] (1)",
+     "color": "Sand",
+     "duration": 2668
+    },
+    {
+     "frame": 132144,
+     "name": "♪ Vintage Culture, Viot - Anthem (Original Mix)",
+     "color": "Purple",
+     "duration": 6715
+    },
+    {
+     "frame": 132166,
+     "name": "DROP 19",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 133593,
+     "name": "DROP 20",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 137518,
+     "name": "DROP 21",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 139258,
+     "name": "♪ Noir feat. Haze - Around (Viot, Gabe & Bhaskar Remix)",
+     "color": "Purple",
+     "duration": 8033
+    },
+    {
+     "frame": 140385,
+     "name": "DROP 22",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 142526,
+     "name": "DROP 23",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 145192,
+     "name": "DROP 24",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 147334,
+     "name": "DROP 25",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 148759,
+     "name": "DROP 26",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 151973,
+     "name": "DROP 27",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 154662,
+     "name": "♪ Jorge Ben - Chove Chuva (Viot & Let BR Remix)",
+     "color": "Purple",
+     "duration": 5792
+    },
+    {
+     "frame": 155186,
+     "name": "DROP 28",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 157819,
+     "name": "DROP 29",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 159960,
+     "name": "DROP 30",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 162180,
+     "name": "♪ Carloh - Back To House (Original Mix)",
+     "color": "Purple",
+     "duration": 5078
+    },
+    {
+     "frame": 162549,
+     "name": "DROP 31",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 165762,
+     "name": "DROP 32",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 168722,
+     "name": "♪ Adam Ten, Viot - Put Id Down 30.8",
+     "color": "Purple",
+     "duration": 5918
+    },
+    {
+     "frame": 168974,
+     "name": "DROP 33",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 172543,
+     "name": "DROP 34",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 173971,
+     "name": "DROP 35",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175031,
+     "name": "DROP 36",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175342,
+     "name": "♪ Khia - My Neck My Back (Beltran Funky Edit)",
+     "color": "Purple",
+     "duration": 6803
+    },
+    {
+     "frame": 176470,
+     "name": "DROP 37",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 177541,
+     "name": "DROP 38",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 180040,
+     "name": "DROP 39",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 182124,
+     "name": "♪ Cajmere, Dajae - Brighter Days (Marco Lys Remix)",
+     "color": "Purple",
+     "duration": 6438
+    },
+    {
+     "frame": 182174,
+     "name": "DROP 40",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 183966,
+     "name": "DROP 41",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 187179,
+     "name": "DROP 42",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 188964,
+     "name": "DROP 43",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 190813,
+     "name": "♪ Música do Timeline 4 Set 7 (98:02)",
+     "color": "Sand",
+     "duration": 555
+    },
+    {
+     "frame": 191106,
+     "name": "DROP 44",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 194318,
+     "name": "♪ Música do Timeline 4 Set 7 (100:31)",
+     "color": "Sand",
+     "duration": 746
+    },
+    {
+     "frame": 194675,
+     "name": "DROP 45",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 197174,
+     "name": "DROP 46",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 198602,
+     "name": "DROP 47",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 201097,
+     "name": "DROP 48",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 202880,
+     "name": "DROP 49",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 204665,
+     "name": "DROP 50",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 206449,
+     "name": "DROP 51",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 208935,
+     "name": "♪ Viot - The Ride (Original Mix)",
+     "color": "Purple",
+     "duration": 6356
+    },
+    {
+     "frame": 208948,
+     "name": "DROP 52",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 211095,
+     "name": "DROP 53",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 214308,
+     "name": "DROP 54",
+     "color": "Red",
+     "duration": 1
+    }
+   ]
+  },
+  {
+   "timeline": "9x16 · v0.17.0 · Drops",
+   "target_dir": "/Users/juniorsousa/Library/CloudStorage/Dropbox/VIOT/2026_12_06 - Connection Surreal/9x16 single cam",
+   "mark_in": 94868,
+   "mark_out": 214664,
+   "mode": "Individual clips",
+   "output": "V1-0001_JRS4228.mp4 and more",
+   "status": "Complete",
+   "pct": 100,
+   "eta_ms": null,
+   "clips": [
+    {
+     "track": 1,
+     "name": "JRS4228.MP4",
+     "start": 94868,
+     "end": 95577
+    },
+    {
+     "track": 1,
+     "name": "JRS4229.MP4",
+     "start": 97017,
+     "end": 97821
+    },
+    {
+     "track": 1,
+     "name": "JRS4230.MP4",
+     "start": 99517,
+     "end": 100232
+    },
+    {
+     "track": 1,
+     "name": "JRS4231.MP4",
+     "start": 102362,
+     "end": 103076
+    },
+    {
+     "track": 1,
+     "name": "JRS4232.MP4",
+     "start": 108428,
+     "end": 109138
+    },
+    {
+     "track": 1,
+     "name": "JRS4233.MP4",
+     "start": 111992,
+     "end": 112720
+    },
+    {
+     "track": 1,
+     "name": "JRS4234.MP4",
+     "start": 115523,
+     "end": 115791
+    },
+    {
+     "track": 1,
+     "name": "JRS4235.MP4",
+     "start": 117520,
+     "end": 118234
+    },
+    {
+     "track": 1,
+     "name": "JRS4236.MP4",
+     "start": 119673,
+     "end": 120387
+    },
+    {
+     "track": 1,
+     "name": "JRS4237.MP4",
+     "start": 121814,
+     "end": 122528
+    },
+    {
+     "track": 1,
+     "name": "JRS4238.MP4",
+     "start": 125027,
+     "end": 125741
+    },
+    {
+     "track": 1,
+     "name": "JRS4239.MP4",
+     "start": 127526,
+     "end": 128240
+    },
+    {
+     "track": 1,
+     "name": "JRS4240.MP4",
+     "start": 130025,
+     "end": 130739
+    },
+    {
+     "track": 1,
+     "name": "JRS4241.MP4",
+     "start": 140028,
+     "end": 140742
+    },
+    {
+     "track": 1,
+     "name": "JRS4243.MP4",
+     "start": 144835,
+     "end": 145549
+    },
+    {
+     "track": 1,
+     "name": "JRS4244.MP4",
+     "start": 148404,
+     "end": 149119
+    },
+    {
+     "track": 1,
+     "name": "JRS4245.MP4",
+     "start": 151614,
+     "end": 152331
+    },
+    {
+     "track": 1,
+     "name": "JRS4246.MP4",
+     "start": 154829,
+     "end": 155543
+    },
+    {
+     "track": 1,
+     "name": "JRS4247.MP4",
+     "start": 157116,
+     "end": 158198
+    },
+    {
+     "track": 1,
+     "name": "JRS4248.MP4",
+     "start": 162192,
+     "end": 162906
+    },
+    {
+     "track": 1,
+     "name": "JRS4249.MP4",
+     "start": 165405,
+     "end": 166119
+    },
+    {
+     "track": 1,
+     "name": "JRS4250.MP4",
+     "start": 168617,
+     "end": 169331
+    },
+    {
+     "track": 1,
+     "name": "JRS4251.MP4",
+     "start": 172186,
+     "end": 172900
+    },
+    {
+     "track": 1,
+     "name": "JRS4252.MP4",
+     "start": 183609,
+     "end": 184323
+    },
+    {
+     "track": 1,
+     "name": "JRS4253.MP4",
+     "start": 186822,
+     "end": 187536
+    },
+    {
+     "track": 1,
+     "name": "JRS4254.MP4",
+     "start": 196817,
+     "end": 197531
+    },
+    {
+     "track": 1,
+     "name": "JRS4255.MP4",
+     "start": 200763,
+     "end": 201452
+    },
+    {
+     "track": 1,
+     "name": "JRS4256.MP4",
+     "start": 208904,
+     "end": 209612
+    },
+    {
+     "track": 1,
+     "name": "JRS4257.MP4",
+     "start": 210738,
+     "end": 211452
+    },
+    {
+     "track": 1,
+     "name": "JRS4258.MP4",
+     "start": 213951,
+     "end": 214665
+    }
+   ],
+   "markers": [
+    {
+     "frame": 95226,
+     "name": "DROP 1",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 95314,
+     "name": "♪ Viot - Cardio (Extended Mix)",
+     "color": "Purple",
+     "duration": 5466
+    },
+    {
+     "frame": 97374,
+     "name": "DROP 2",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 99874,
+     "name": "DROP 3",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 102719,
+     "name": "DROP 4",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 108784,
+     "name": "DROP 5",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 112360,
+     "name": "DROP 6",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 115567,
+     "name": "DROP 7",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 117877,
+     "name": "DROP 8",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120029,
+     "name": "DROP 9",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 120396,
+     "name": "♪ Viot - Flex (Extended Mix)",
+     "color": "Purple",
+     "duration": 5310
+    },
+    {
+     "frame": 120988,
+     "name": "♪ Kevin McKay, Discosteps - Only You (Extended Mix)",
+     "color": "Sand",
+     "duration": 2388
+    },
+    {
+     "frame": 122171,
+     "name": "DROP 10",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 125384,
+     "name": "DROP 11",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 127873,
+     "name": "♪ Adrian Hour - Kickback (Original Mix)",
+     "color": "Purple",
+     "duration": 3622
+    },
+    {
+     "frame": 127883,
+     "name": "DROP 12",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 130382,
+     "name": "DROP 13",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 131752,
+     "name": "♪ Sidney Charles - Swing Theory [www.slider.kz] (1)",
+     "color": "Sand",
+     "duration": 2668
+    },
+    {
+     "frame": 132144,
+     "name": "♪ Vintage Culture, Viot - Anthem (Original Mix)",
+     "color": "Purple",
+     "duration": 6715
+    },
+    {
+     "frame": 139258,
+     "name": "♪ Noir feat. Haze - Around (Viot, Gabe & Bhaskar Remix)",
+     "color": "Purple",
+     "duration": 8033
+    },
+    {
+     "frame": 140385,
+     "name": "DROP 14",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 145192,
+     "name": "DROP 15",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 148759,
+     "name": "DROP 16",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 151973,
+     "name": "DROP 17",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 154662,
+     "name": "♪ Jorge Ben - Chove Chuva (Viot & Let BR Remix)",
+     "color": "Purple",
+     "duration": 5792
+    },
+    {
+     "frame": 155186,
+     "name": "DROP 18",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 157819,
+     "name": "DROP 19",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 162180,
+     "name": "♪ Carloh - Back To House (Original Mix)",
+     "color": "Purple",
+     "duration": 5078
+    },
+    {
+     "frame": 162549,
+     "name": "DROP 20",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 165762,
+     "name": "DROP 21",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 168722,
+     "name": "♪ Adam Ten, Viot - Put Id Down 30.8",
+     "color": "Purple",
+     "duration": 5918
+    },
+    {
+     "frame": 168974,
+     "name": "DROP 22",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 172543,
+     "name": "DROP 23",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 175342,
+     "name": "♪ Khia - My Neck My Back (Beltran Funky Edit)",
+     "color": "Purple",
+     "duration": 6803
+    },
+    {
+     "frame": 182124,
+     "name": "♪ Cajmere, Dajae - Brighter Days (Marco Lys Remix)",
+     "color": "Purple",
+     "duration": 6438
+    },
+    {
+     "frame": 183966,
+     "name": "DROP 24",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 187179,
+     "name": "DROP 25",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 190813,
+     "name": "♪ Música do Timeline 4 Set 7 (98:02)",
+     "color": "Sand",
+     "duration": 555
+    },
+    {
+     "frame": 194318,
+     "name": "♪ Música do Timeline 4 Set 7 (100:31)",
+     "color": "Sand",
+     "duration": 746
+    },
+    {
+     "frame": 197174,
+     "name": "DROP 26",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 201097,
+     "name": "DROP 27",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 208935,
+     "name": "♪ Viot - The Ride (Original Mix)",
+     "color": "Purple",
+     "duration": 6356
+    },
+    {
+     "frame": 208948,
+     "name": "DROP 28",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 211095,
+     "name": "DROP 29",
+     "color": "Red",
+     "duration": 1
+    },
+    {
+     "frame": 214308,
+     "name": "DROP 30",
+     "color": "Red",
+     "duration": 1
+    }
+   ]
+  }
+ ]
+}
